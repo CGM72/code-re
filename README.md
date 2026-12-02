@@ -19,6 +19,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-11-27 | C | [Register Bit Manipulation / 레지스터 비트 연산](exercises/2026-11-27_c_register_bits/problem.md) |
 | 2026-11-30 | Verilog | [4-bit Shift Register / 시프트 레지스터](exercises/2026-11-30_verilog_shift_register/problem.md) |
 | 2026-12-01 | SystemVerilog | [Rising Edge Detector / 상승 에지 검출기](exercises/2026-12-01_sv_edge_detector/problem.md) |
+| 2026-12-02 | C | [Array Sum / 배열 합계](exercises/2026-12-02_c_array_sum/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
