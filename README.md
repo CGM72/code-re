@@ -21,6 +21,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-01 | SystemVerilog | [Rising Edge Detector / 상승 에지 검출기](exercises/2026-12-01_sv_edge_detector/problem.md) |
 | 2026-12-02 | C | [Array Sum / 배열 합계](exercises/2026-12-02_c_array_sum/problem.md) |
 | 2026-12-03 | Verilog | [4-to-2 Priority Encoder / 우선순위 인코더](exercises/2026-12-03_verilog_priority_encoder/problem.md) |
+| 2026-12-04 | SystemVerilog | [Even Parity Generator / 짝수 패리티 생성기](exercises/2026-12-04_sv_parity_generator/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
