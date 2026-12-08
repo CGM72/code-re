@@ -23,6 +23,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-03 | Verilog | [4-to-2 Priority Encoder / 우선순위 인코더](exercises/2026-12-03_verilog_priority_encoder/problem.md) |
 | 2026-12-04 | SystemVerilog | [Even Parity Generator / 짝수 패리티 생성기](exercises/2026-12-04_sv_parity_generator/problem.md) |
 | 2026-12-07 | C | [Reverse 8 bits / 8비트 순서 뒤집기](exercises/2026-12-07_c_bit_reverse/problem.md) |
+| 2026-12-08 | Verilog | [2-to-4 Decoder / 2:4 디코더](exercises/2026-12-08_verilog_decoder/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
