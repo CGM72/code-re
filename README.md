@@ -26,6 +26,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-08 | Verilog | [2-to-4 Decoder / 2:4 디코더](exercises/2026-12-08_verilog_decoder/problem.md) |
 | 2026-12-09 | SystemVerilog | [Saturating Counter / 포화 카운터](exercises/2026-12-09_sv_saturating_counter/problem.md) |
 | 2026-12-10 | C | [Count Set Bits / 1인 비트 개수 세기](exercises/2026-12-10_c_bit_count/problem.md) |
+| 2026-12-11 | Verilog | [8-bit Register with Enable / Enable 레지스터](exercises/2026-12-11_verilog_register_enable/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
