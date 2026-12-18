@@ -31,6 +31,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-15 | C | [Register Bit Field / 레지스터 비트 필드 추출](exercises/2026-12-15_c_bit_field/problem.md) |
 | 2026-12-16 | Verilog | [Half Adder / 반가산기](exercises/2026-12-16_verilog_half_adder/problem.md) |
 | 2026-12-17 | SystemVerilog | [Full Adder / 전가산기](exercises/2026-12-17_sv_full_adder/problem.md) |
+| 2026-12-18 | C | [16-bit Byte Swap / 바이트 순서 교환](exercises/2026-12-18_c_byte_swap/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
