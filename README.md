@@ -34,6 +34,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-18 | C | [16-bit Byte Swap / 바이트 순서 교환](exercises/2026-12-18_c_byte_swap/problem.md) |
 | 2026-12-21 | Verilog | [4-bit Ripple Carry Adder / 리플 캐리 가산기](exercises/2026-12-21_verilog_ripple_carry_adder/problem.md) |
 | 2026-12-22 | SystemVerilog | [4-bit Unsigned Comparator / 4비트 비교기](exercises/2026-12-22_sv_comparator/problem.md) |
+| 2026-12-23 | C | [Power of Two / 2의 거듭제곱 판별](exercises/2026-12-23_c_power_of_two/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
