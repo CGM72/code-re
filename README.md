@@ -39,6 +39,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-25 | SystemVerilog | [D Flip-Flop with Asynchronous Reset / 비동기 리셋 D 플립플롭](exercises/2026-12-25_sv_d_flip_flop/problem.md) |
 | 2026-12-28 | C | [Toggle a Register Bit / 레지스터 비트 반전](exercises/2026-12-28_c_bit_toggle/problem.md) |
 | 2026-12-29 | Verilog | [4-bit Up/Down Counter / 업다운 카운터](exercises/2026-12-29_verilog_up_down_counter/problem.md) |
+| 2026-12-30 | SystemVerilog | [3-to-8 One-hot Decoder / 원핫 디코더](exercises/2026-12-30_sv_onehot_decoder/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
