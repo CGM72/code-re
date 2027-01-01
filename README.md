@@ -41,6 +41,7 @@ One small coding problem per weekday (Monday–Friday), alternating Verilog, Sys
 | 2026-12-29 | Verilog | [4-bit Up/Down Counter / 업다운 카운터](exercises/2026-12-29_verilog_up_down_counter/problem.md) |
 | 2026-12-30 | SystemVerilog | [3-to-8 One-hot Decoder / 원핫 디코더](exercises/2026-12-30_sv_onehot_decoder/problem.md) |
 | 2026-12-31 | C | [8-bit Rotate Left / 8비트 순환 시프트](exercises/2026-12-31_c_bit_rotate/problem.md) |
+| 2027-01-01 | Verilog | [Periodic Pulse Generator / 주기적 펄스 생성기](exercises/2027-01-01_verilog_pulse_generator/problem.md) |
 
 Try the problem first, then compare your code with the solution.
 먼저 문제를 풀고 정답 코드와 비교하세요.
